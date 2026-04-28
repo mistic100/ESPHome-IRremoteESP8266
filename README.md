@@ -11,6 +11,7 @@ It does NOT support receive mode.
 - [fujitsu-264](#fujitsu-264)
 - [panasonic](#panasonic)
 - [electra](#electra)
+- [samsung](#samsung)
 - [sharp](#sharp)
 - [mitsubishi](#mitsubishi)
 
@@ -164,6 +165,14 @@ climate:
     name: 'Living Room AC'
 ```
 
+## samsung
+
+```yaml
+climate:
+  - platform: samsung
+    name: 'Living Room AC'
+```
+
 ## sharp
 
 ```yaml
@@ -184,6 +193,7 @@ climate:
 
 ## Changelog
 
+- **2026.12.28**: Add Samsung platform
 - **2026.12.19**: Fix Mitsubishi build on ESPHome 2026.12
 - **2026.07.19**: Add `debounce` option to all platforms
 - **2026.06.06**: Add `horizontal_swing` to Fujitsu platform

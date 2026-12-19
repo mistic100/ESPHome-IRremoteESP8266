@@ -184,6 +184,7 @@ climate:
 
 ## Changelog
 
+- **2026.12.19**: Fix Mitsubishi build on ESPHome 2026.12
 - **2026.07.19**: Add `debounce` option to all platforms
 - **2026.06.06**: Add `horizontal_swing` to Fujitsu platform
 - **2026.05.16**: Add Eco and Powerful presets to Fujitsu platform

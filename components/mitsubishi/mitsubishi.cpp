@@ -41,7 +41,7 @@ namespace esphome
             case Model::MITSUBISHI_AC:
                 this->minimum_temperature_ = kMitsubishiAcMinTemp;
                 this->maximum_temperature_ = kMitsubishiAcMaxTemp;
-                this->supports_fan_only_ = true;
+                this->modes_.insert(climate::CLIMATE_MODE_FAN_ONLY);
                 this->fan_modes_ = {
                     climate::CLIMATE_FAN_AUTO,
                     climate::CLIMATE_FAN_LOW,
@@ -59,7 +59,7 @@ namespace esphome
             case Model::MITSUBISHI136:
                 this->minimum_temperature_ = kMitsubishi136MinTemp;
                 this->maximum_temperature_ = kMitsubishi136MaxTemp;
-                this->supports_fan_only_ = true;
+                this->modes_.insert(climate::CLIMATE_MODE_FAN_ONLY);
                 this->fan_modes_ = {
                     climate::CLIMATE_FAN_LOW,
                     climate::CLIMATE_FAN_MEDIUM,
@@ -74,7 +74,7 @@ namespace esphome
             case Model::MITSUBISHI112:
                 this->minimum_temperature_ = kMitsubishi112MinTemp;
                 this->maximum_temperature_ = kMitsubishi112MaxTemp;
-                this->supports_fan_only_ = false;
+                this->modes_.erase(climate::CLIMATE_MODE_FAN_ONLY);
                 this->fan_modes_ = {
                     climate::CLIMATE_FAN_LOW,
                     climate::CLIMATE_FAN_MEDIUM,
